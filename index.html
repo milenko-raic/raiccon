@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-+paNftZB0daFebefNibj1xm5paYrjl2eZ7SWy/Ej3N4=' 'sha256-TJS7vZEPXHx9rR+6Ubb09qnrafwEgHW3cYzhkx70JMg=' 'sha256-yXkVhCgWrNgWmBWfYdNadmLlNY9gCkbjy5FF5Ola0cc=' 'sha256-HYPsdU5Vg5nBDyiGxij12ROZF/nFyqKZ5HeFCCD2bck=' 'sha256-HnBG+cT26gR6c6ad45zQ4ElS8EQfXYFDuib5vO4tcrs=' 'sha256-7sXaEIp3XB1UacXO8YybV2o6b7TG1BwQlXBGXQqx9b0=' 'sha256-ivfq+63ZZMP+QSJnVoi0xwOoOxhVRIesLHJGmkis3Ps=' 'sha256-n/COt6E3kanfS9A4ND/PbUjR6W/aMzA9bCfAinuLR0U=' 'sha256-ipBkFw8C1Sbz2a6WdRFc9PNocZ5sB163hf87T7wkeko=' 'sha256-V+tDmiq5leqaHLeMct7WqYp5sJv+04o0L9UmQqPKCF4=' 'sha256-r0opWBN2uJ/xHMYSUEIZTcNvRrmQTy9LcNzXRSDvthE=' 'sha256-PrBivVbIOuNZbUTzLODAth9BJlln4NK8/Z1Fw+j8kig=' 'sha256-9zrE2qQ0QhHXUMWKfw15hgoUMZIH/gGYZJS/xTXjBdk='; style-src 'unsafe-inline'; img-src data:; font-src 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; media-src 'none'; worker-src 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-+paNftZB0daFebefNibj1xm5paYrjl2eZ7SWy/Ej3N4=' 'sha256-TJS7vZEPXHx9rR+6Ubb09qnrafwEgHW3cYzhkx70JMg=' 'sha256-yXkVhCgWrNgWmBWfYdNadmLlNY9gCkbjy5FF5Ola0cc=' 'sha256-HYPsdU5Vg5nBDyiGxij12ROZF/nFyqKZ5HeFCCD2bck=' 'sha256-HnBG+cT26gR6c6ad45zQ4ElS8EQfXYFDuib5vO4tcrs=' 'sha256-7sXaEIp3XB1UacXO8YybV2o6b7TG1BwQlXBGXQqx9b0=' 'sha256-ivfq+63ZZMP+QSJnVoi0xwOoOxhVRIesLHJGmkis3Ps=' 'sha256-n/COt6E3kanfS9A4ND/PbUjR6W/aMzA9bCfAinuLR0U=' 'sha256-ipBkFw8C1Sbz2a6WdRFc9PNocZ5sB163hf87T7wkeko=' 'sha256-V+tDmiq5leqaHLeMct7WqYp5sJv+04o0L9UmQqPKCF4=' 'sha256-r0opWBN2uJ/xHMYSUEIZTcNvRrmQTy9LcNzXRSDvthE=' 'sha256-PrBivVbIOuNZbUTzLODAth9BJlln4NK8/Z1Fw+j8kig=' 'sha256-URVcuUiEq4a2/qx6ifzerlcK8IC9DFCS9tZLHOf2wWw='; style-src 'unsafe-inline'; img-src data:; font-src 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; media-src 'none'; worker-src 'none';">
 <script>try{let c=localStorage.getItem('raiconn-consent');let t=c==='preferences'&&localStorage.getItem('raiconn-theme')==='maritime'?'maritime':'eco';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='eco'}</script>
 
 <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
@@ -2195,6 +2195,16 @@ html[data-theme="eco"], html[data-theme="maritime"] {--raiconn-precision-gear:va
 @media(max-width:720px){.dispatch-incident{grid-template-columns:1fr;gap:16px;padding:20px}.dispatch-incident-body{border-left:0;border-top:1px solid #c8d0c6;padding:16px 0 0}.v10-notice .v10-status{margin-bottom:18px}.v10-notice .v10-missions article{padding:18px}.dispatch-incident-heading{grid-template-columns:46px minmax(0,1fr)}.dispatch-hazard{width:46px;height:46px;font-size:29px}}
 @media print{.v10-notice-card{background:white!important;padding:22px!important}.dispatch-incident{break-inside:avoid}}
 
+
+/* Fourth field assignment: preserve the institutional, full-bleed dispatch. */
+.v10-notice .v10-missions{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+.v10-notice .v10-missions .olovo-card>span a{color:inherit;text-decoration:none}
+.v10-notice .v10-missions .olovo-card>span a:hover{text-decoration:underline}
+.v10-notice .olovo-copy p{margin:0 0 10px;line-height:1.55}
+.v10-notice .olovo-copy .olovo-motto{margin:14px 0 0;padding-top:12px;border-top:1px solid #d3dbd5;font-weight:800;color:#203b3d!important}
+@media(max-width:1050px){.v10-notice .v10-missions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.v10-notice .v10-missions{grid-template-columns:1fr}}
+
 </style>
 <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -2293,7 +2303,7 @@ html[data-theme="eco"], html[data-theme="maritime"] {--raiconn-precision-gear:va
 <p data-dispatch="safety">For safety reasons, operators without bulbous bow experience have been deprecated.</p>
 <p data-dispatch="eggs">A tracked vessel carrying SEK 400,000 worth of eggs capsized on dry land.</p>
 <p class="dispatch-punchline" data-dispatch="balkan">The Balkan Engineering Department has assumed operational control to demonstrate how to cross a field without producing an omelette.</p>
-</div></div><div class="v10-missions"><article><span>01 / XELVIK</span><h3>Lambda Unit</h3><p>The Harbour Master has been assigned to the Xelvik domain.</p></article><article><span>02 / KVÄNUM</span><h3>N.O.I.S.E. Pilot</h3><p>Assigned to the Rakija operation in the Kvänum enclave.</p></article><article><span>03 / TRÅVAD</span><h3>N.O.I.S.E. Foreman</h3><p>Dispatched to sound door openings in the Tråvad exclave.</p></article></div><p class="v10-note">Fictional maritime field dispatch · brand storytelling only. Not a statement of operational capability, client engagement or municipal affiliation.</p></div></div></section>
+</div></div><div class="v10-missions"><article><span>01 / XELVIK</span><h3>Lambda Unit</h3><p>The Harbour Master has been assigned to the Xelvik domain.</p></article><article><span>02 / KVÄNUM</span><h3>N.O.I.S.E. Pilot</h3><p>Assigned to the Rakija operation in the Kvänum enclave.</p></article><article><span>03 / TRÅVAD</span><h3>N.O.I.S.E. Foreman</h3><p>Dispatched to sound door openings in the Tråvad exclave.</p></article><article class="olovo-card" aria-labelledby="olovo-title"><span><a href="https://noiseharbour.eu/" target="_blank" rel="noopener noreferrer">04 / N.O.I.S.E. HARBOUR <span aria-hidden="true">↗</span></a></span><h3 id="olovo-title" data-olovo="title">Zero Lead. Unregistered Holes.</h3><div class="olovo-copy"><p data-olovo="p1">The Admiralty has developed OLOVO PENTA to survey the holes between pixels.</p><p data-olovo="p2">Generic browser translation has temporarily classified an entire Bosnian municipality as a heavy metal.</p><p data-olovo="p3">A lead-free certificate has been issued. Gloryholm standards have been adopted. Hålbarhetsverket has been founded.</p><p class="olovo-motto" data-olovo="motto">No hole shall remain without jurisdiction.</p></div></article></div><p class="v10-note">Fictional maritime field dispatch · brand storytelling only. Not a statement of operational capability, client engagement or municipal affiliation.</p></div></div></section>
 </main>
 <footer class="site-footer"><div class="container"><div class="footer-main"><div><div class="footer-logo"><span aria-hidden="true" class="brand-mark"><svg class="raiconn-wheel-mark" aria-hidden="true" focusable="false" viewBox="103 525 485 486" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -2871,7 +2881,7 @@ const releaseLocales = {
  sv:['RESERVERAD VARUMÄRKESADRESS','Grundarens personliga e-postadress används tillfälligt medan varumärket etableras. Beroenden hålls under CONN.CHANGE.','PARAPLY / FÄLTRAPPORT','Varumärkesparaply under uppbyggnad.','● CONN.CHANGE · PÅGÅR','Amiralitetet upplever brist på potatis från Tråvad. I kombination med kylan har vår pneumatiska sköldpadda övergått till vattenfallsutlopp och vinterdvala medan amiralitetet söker vatten på N.O.I.S.E. Harbour-domänen.','Hamnkaptenen har tilldelats Xelvik-domänen.','Tilldelad Rakija-operationen i Kvänums enklav.','Utsänd för att loda dörröppningar i Tråvads exklav.','Fiktiv maritim fältrapport · endast varumärkesberättelse, inte operativ kapacitet, kunduppdrag eller kommunal anknytning.'],
  hr:['REZERVIRANA ADRESA BRENDA','Osobna adresa e-pošte osnivača koristi se privremeno dok se brend uspostavlja. Ovisnosti se vode pod CONN.CHANGE.','KROVNI BREND / TERENSKO IZVJEŠĆE','Krovni brend u izgradnji.','● CONN.CHANGE · U TIJEKU','Admiralitet se suočava s nestašicom krumpira iz Tråvada. Zbog hladnoće naša pneumatska kornjača prešla je na način rada vodopada i zimski san dok admiralitet traži vodu na domeni N.O.I.S.E. Harbour.','Lučki kapetan raspoređen je na domenu Xelvik.','Dodijeljen operaciji Rakija u enklavi Kvänum.','Poslan na sondiranje otvora vrata u eksklavi Tråvad.','Fiktivno pomorsko terensko izvješće · samo narativ brenda, ne tvrdnja o operativnoj sposobnosti, klijentu ili općinskoj povezanosti.']
 };
-const localeNodes=[...document.querySelectorAll('.v10-routing .v10-label,.v10-routing p,.v10-notice .eyebrow,.v10-notice h2,.v10-status,.v10-dispatch,.v10-missions p,.v10-notice .v10-note')];
+const localeNodes=[...document.querySelectorAll('.v10-routing .v10-label,.v10-routing p,.v10-notice .eyebrow,.v10-notice h2,.v10-status,.v10-dispatch,.v10-missions article:not(.olovo-card) p,.v10-notice .v10-note')];
 const originalLocale=localeNodes.map(n=>n.textContent);
 function applyReleaseLocale(){const text=releaseLocales[document.documentElement.lang]||originalLocale;localeNodes.forEach((node,i)=>node.textContent=text[i]);}
 applyReleaseLocale();
@@ -2885,6 +2895,15 @@ const dispatchLocales={
 };
 function translateDispatch(){const t=dispatchLocales[document.documentElement.lang]||dispatchLocales.en;document.querySelectorAll('[data-dispatch]').forEach(node=>{node.textContent=t[node.dataset.dispatch]||node.textContent;});}
 translateDispatch();new MutationObserver(translateDispatch).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+
+/* Fourth assignment, localized separately to preserve the original assignment mappings. */
+const olovoLocales={
+ en:{title:'Zero Lead. Unregistered Holes.',p1:'The Admiralty has developed OLOVO PENTA to survey the holes between pixels.',p2:'Generic browser translation has temporarily classified an entire Bosnian municipality as a heavy metal.',p3:'A lead-free certificate has been issued. Gloryholm standards have been adopted. Hålbarhetsverket has been founded.',motto:'No hole shall remain without jurisdiction.'},
+ sv:{title:'Noll bly. Oregistrerade hål.',p1:'Amiralitetet har utvecklat OLOVO PENTA för att kartlägga hålen mellan pixlarna.',p2:'En generisk webbläsaröversättning har tillfälligt klassificerat en hel bosnisk kommun som en tungmetall.',p3:'Ett blyfrihetscertifikat har utfärdats. Gloryholms standarder har antagits. Hålbarhetsverket har grundats.',motto:'Inget hål skall förbli utan jurisdiktion.'},
+ hr:{title:'Nula olova. Neregistrirane rupe.',p1:'Admiralitet je razvio OLOVO PENTA za kartiranje rupa između piksela.',p2:'Generički prijevod u pregledniku privremeno je klasificirao cijelu bosanskohercegovačku općinu kao teški metal.',p3:'Izdan je certifikat o nepostojanju olova. Usvojeni su standardi Gloryholma. Osnovan je Hålbarhetsverket.',motto:'Nijedna rupa ne smije ostati bez jurisdikcije.'}
+};
+function translateOlovo(){const t=olovoLocales[document.documentElement.lang]||olovoLocales.en;document.querySelectorAll('[data-olovo]').forEach(node=>{node.textContent=t[node.dataset.olovo]||node.textContent;});}
+translateOlovo();new MutationObserver(translateOlovo).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 </script>
 </body>
 </html>
